@@ -1,0 +1,10 @@
+antlr4-python3-runtime==4.13.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+pytz==2026.6
+requests==2.34.2
+simplejson==4.3.0
+stix2==3.0.2
+stix2-patterns==2.1.2
+urllib3==2.8.1

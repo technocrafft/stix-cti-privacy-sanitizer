@@ -1,0 +1,71 @@
+{
+    "type": "bundle",
+    "id": "bundle--894d72b7-d1c8-4400-86e6-96283927fa0f",
+    "objects": [
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--4abcd381-86bf-4c4b-b1a6-89b7878627c8",
+            "created": "2026-12-24T15:25:31.687368Z",
+            "modified": "2026-12-24T15:25:31.687368Z",
+            "name": "National Law Enforcement Cyber Unit",
+            "identity_class": "organization",
+            "sectors": [
+                "government-national-security"
+            ]
+        },
+        {
+            "type": "marking-definition",
+            "spec_version": "2.1",
+            "id": "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da",
+            "created": "2017-01-20T00:00:00.000Z",
+            "definition_type": "tlp",
+            "name": "TLP:GREEN",
+            "definition": {
+                "tlp": "green"
+            }
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--1aed96fe-1dde-4073-bbf4-8603925630bb",
+            "created_by_ref": "identity--4abcd381-86bf-4c4b-b1a6-89b7878627c8",
+            "created": "2026-12-24T15:25:31.68921Z",
+            "modified": "2026-12-24T15:25:31.68921Z",
+            "name": "Sanitized Threat Indicator (CASE-ANON-C62B4D4885EB)",
+            "description": "C2 server linked to darknet trafficking portal. Detected by internal sensor [INTERNAL_SENSOR_IP]. [REDACTED_OPERATIONAL_SOURCE] Contact lead officer [REDACTED_EMAIL] for warrant details.",
+            "pattern": "[ipv4-addr:value = '185.220.101.45']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-24T15:25:31.689154Z",
+            "labels": [
+                "malicious-activity",
+                "sanitized-cti"
+            ],
+            "object_marking_refs": [
+                "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--29f847f4-b215-4109-a7fd-0836e990e674",
+            "created_by_ref": "identity--4abcd381-86bf-4c4b-b1a6-89b7878627c8",
+            "created": "2026-12-24T15:25:31.704998Z",
+            "modified": "2026-12-24T15:25:31.704998Z",
+            "name": "Sanitized Threat Indicator (CASE-ANON-21FC5F8F8424)",
+            "description": "Phishing and encrypted courier coordination domain observed from [INTERNAL_SENSOR_IP]. [REDACTED_OPERATIONAL_SOURCE]",
+            "pattern": "[domain-name:value = 'secure-drop-logistics-node.xyz']",
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-24T15:25:31.704967Z",
+            "labels": [
+                "malicious-activity",
+                "sanitized-cti"
+            ],
+            "object_marking_refs": [
+                "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+            ]
+        }
+    ]
+}
